@@ -55,4 +55,4 @@
 
 <div align="center">⭐ Si alguno de mis proyectos te resulta útil, ¡no olvides dejar una estrella!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=120&section=footer" /></div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=120&section=footer" /></div> 
