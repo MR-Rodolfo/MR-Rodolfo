@@ -7,7 +7,7 @@
 </a>
 <a href="https://xyvenqorix.vercel.app">
   <img src="https://img.shields.io/badge/Portfolio-Visitar-00D4FF?style=flat-square&logo=vercel&logoColor=white" />
-</a></div>---
+</a></div>
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/K5V52BNSX8)
 
